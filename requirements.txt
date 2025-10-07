@@ -1,0 +1,20 @@
+langchain>=0.1.0,<0.2.0
+langchain-community>=0.0.20
+langchain-google-genai==0.0.8
+faiss-cpu==1.12.0
+python-dotenv==1.0.0
+sentence-transformers==2.2.2
+transformers==4.31.0
+tokenizers==0.13.3
+huggingface_hub==0.14.1
+nltk==3.8.1
+pypdf>=3.0.0
+redis>=4.0.0
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+streamlit==1.37.1
+pandas>=2.0.0
+openpyxl>=3.1.2
+
+# .\.venv311\Scripts\Activate.ps1
+# python -m evaluation.generate_dataset ingestion/IT_policies.pdf evaluation/IT_policies_dataset.xlsx --questions-per-chunk 2 --max-chunks 200 --max-questions-total 75 --rpm 30 --delay-s 3.5 --retry-max 4 --retry-backoff-s 6

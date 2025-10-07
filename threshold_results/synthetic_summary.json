@@ -1,0 +1,12 @@
+{
+  "faiss": {
+    "best_threshold": 0.9,
+    "false_pos": 1224,
+    "false_neg": 75
+  },
+  "cache": {
+    "best_threshold": 0.6,
+    "hits": 34,
+    "total": 38
+  }
+}
